@@ -1,0 +1,123 @@
+/* components/AccountSettingsPage.css */
+
+.account-container {
+  width: 100%;
+  height: 100%;
+  background: #f7f7f7;
+  display: flex;
+  flex-direction: column;
+}
+
+.account-title {
+ font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  height: 58px;
+  background: white;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #444;
+  border-bottom: 1px solid #ececec;
+}
+
+.account-card {
+  background: #f3f3f3;
+  padding: 24px 20px 18px;
+  flex-shrink: 0;
+}
+
+.account-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.avatar-wrapper {
+  position: relative;
+  width: 76px;
+  height: 76px;
+}
+
+.avatar-image {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.camera-icon {
+  position: absolute;
+  right: -4px;
+  bottom: 2px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #6c25ff;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #f3f3f3;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.camera-icon:hover {
+  transform: scale(1.05);
+}
+
+.camera-icon svg {
+  width: 13px;
+  height: 13px;
+}
+
+.account-name {
+  font-size: 19px;
+  font-weight: 600;
+  color: #333;
+  margin-top: 4px;
+}
+
+.account-email {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #555;
+}
+
+.account-description {
+  margin-top: 22px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #555;
+}
+
+.divider {
+  border-top: 2px dashed #d8d8d8;
+  flex-shrink: 0;
+}
+
+.logout-wrapper {
+  padding: 20px;
+  flex-shrink: 0;
+}
+
+.logout-btn {
+  background-color: white;
+  border-color: #d0d0d0;
+  color: #666;
+}
+
+.logout-btn:hover {
+  background-color: #fafafa;
+  border-color: #6c25ff;
+  color: #6c25ff;
+}
+
+.bottom-divider {
+  border-top: 2px dashed #d8d8d8;
+  margin-top: auto;
+  flex-shrink: 0;
+}
