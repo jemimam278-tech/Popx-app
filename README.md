@@ -33,3 +33,14 @@ npm install
 
 # Start development server
 npm start
+
+# Project structure
+
+src/
+├── components/
+│   ├── LandingPage.js/css
+│   ├── LoginPage.js/css
+│   ├── SignupPage.js/css
+│   └── AccountSettingsPage.js/css
+├── App.js/css
+└── index.js/css
